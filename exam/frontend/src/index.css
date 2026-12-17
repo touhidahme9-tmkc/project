@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-background: #F8FAFC;
+  --bg-surface: #FFFFFF;
+  --text-main: #0F172A;
+  --text-secondary: #64748B;
+  --border-color: #E2E8F0;
+}
+
+.dark {
+  --bg-background: #0B1120;
+  --bg-surface: #111827;
+  --text-main: #F8FAFC;
+  --text-secondary: #94A3B8;
+  --border-color: #1E293B;
+}
+
+body {
+  background-color: var(--bg-background);
+  color: var(--text-main);
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+}
